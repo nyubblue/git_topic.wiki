@@ -1,0 +1,1 @@
+Khi bạn đã commit rồi thì chứ yên tâm sẽ chẳng bao giờ có thể mất được code đâu chứ bình tĩnh =)) Đầu tiên hãy xem lại hết lịch sử commit bằng cách `git reflog` hãy tìm commit bạn đã commit ở branch bạn xóa, sau đó sử dụng `git branch <new_branch> <commit_hash>` ta có thể thay commit hash bằng HEAD@{n}
