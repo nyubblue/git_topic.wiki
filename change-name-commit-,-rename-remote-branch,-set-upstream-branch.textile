@@ -8,3 +8,5 @@
 >git push origin new_branch
 #Reset the upstream branch for the new_name local branch
 >git push origin -u new_branch
+
+3. 
