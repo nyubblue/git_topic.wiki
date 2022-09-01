@@ -23,3 +23,11 @@ Hủy đưa một file vào staging
 Nếu muốn hủy một file nào đó trong vùng staging chứ không phải toàn bộ thì dùng lệnh
 
 git reset -- filename
+or
+git restore filename
+
+* Luu y : git reset --soft HEAD^  trường hợp này rất tốt trong việc muốn gỡ 1 commit nhưng vẫn cần giữ lại nhưng thay đổi của commit đó, mình có thể thêm tiếp những gì muốn muốn thay đổi và tạo một commit mới
+Lưu ý nếu đã push lên và người khác đã pull về hay base trên nhánh của bạn thì không nên dùng cách trên mà hãy dùng:
+git revert <hash_commit>
+
+nó sẽ tạo một commit xóa những gì bạn đã làm việc trên commit đó.
