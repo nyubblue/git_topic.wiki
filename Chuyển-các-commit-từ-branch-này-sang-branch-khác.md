@@ -41,6 +41,6 @@ Thì ta có thể sử dụng
 
 `git checkout newbranch`
 
-`git cherry-pick 612ecb3~1..9aa1233`
+`git cherry-pick 612ecb3~1..9aa1233`    # or run 3 command `git cherry-pick 9aa1233 `, `git cherry-pick 453ac3d` , `git cherry-pick 612ecb3`
 
 `# git cherry-pick applies those three commits to newbranch.`
