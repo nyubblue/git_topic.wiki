@@ -24,15 +24,16 @@ git push -u my_upstream_remote  main
 Now, inspect the content of the “config” file located in the .git directory.
 
 $ cat .git/config
-
 [core]
         repositoryformatversion = 0
-        filemode = true
+        filemode = false
         bare = false
         logallrefupdates = true
-[remote "origin"]
-        url = <repo_url>
-        fetch = +refs/heads/*:refs/remotes/origin/*
-[branch "master"]
-        remote = origin
-        merge = refs/heads/master
+        symlinks = false
+        ignorecase = true
+[remote "my_upstream"]
+        url = git@github.com:buyn159/git_practice.git
+        fetch = +refs/heads/*:refs/remotes/my_upstream/*
+[branch "feature/main"]
+        remote = my_upstream
+        merge = refs/heads/feature/main
