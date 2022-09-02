@@ -1,4 +1,4 @@
-ạo một liên kết
+Tạo một liên kết
 Giả sử kho chứa từ xa có địa chỉ url (https hoặc ssh) cần tạo ra liên kết đến nó đặt tên là remote-name thì thực hiện lệnh
 
 git remote add remote-name url
