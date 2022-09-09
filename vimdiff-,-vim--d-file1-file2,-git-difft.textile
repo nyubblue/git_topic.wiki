@@ -1,0 +1,55 @@
+1. config 
+
+$ git config diff.tool vimdiff
+$ git config difftool.prompt false
+
+2. vimdiff
+
+vim -d file1 file2
+
+or
+
+vimdiff [options] file1 file2
+
+[option] with -o will horization for comparing the changes
+
+2.1) To apply changes from the left file to the right file:
+
+:diffput
+
+2.2) To apply changes from the right file to the left file:
+
+:diffget
+
+2.3) How to undo changes
+***** run command 1
+
+:diffupdate
+
+***** press  'u' of keyboard for last change  
+
+***** continue press  'u' of keyboard for the next of last change  
+
+2.4) How to exit the diff window
+:qa to exit all the files without saving.
+:q to exit the files one by one without saving.
+:wq! to save and exit files one by one.
+:cq to quit and not save
+:w! to quit and save overriden
+
+
+2.5) How to navigate in diff window
+* Navigate between diff windows
+To navigate between panes, use a key combination of Ctrl+W+W. The cursor will switch between the files once you press the keys.
+
+* Jump to changes
+Instead of scrolling down line by line and scanning for the changes, you can jump to the change with a specific key combination:
+
+To move to the previous change use: [ + c.
+To move to the previous change use: ] + c
+
+2.6) set the display for line numbers for windows
+
+:set number
+
+
