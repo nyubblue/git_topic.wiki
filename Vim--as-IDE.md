@@ -22,3 +22,17 @@ For instance, you are at line 11 and execute % command then it will move cursor 
 
 ![image](https://user-images.githubusercontent.com/43179688/189397022-76af7faf-d7c1-41e2-9bb4-b524c3a8ac08.png)
 
+
+4. Execute shell commands: 
+:!<command>
+
+ex:
+:!pwd
+
+![image](https://user-images.githubusercontent.com/43179688/189397714-d33ab986-255c-4b71-b665-272284b93ac0.png)
+
+
+However, if you want to multiple shell commands then execute following command −
+:shell
+
+
